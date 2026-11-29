@@ -1,38 +1,91 @@
-# Hi 👋, I'm MOAZZAM ILYAS 
+<div align="center">
 
-### Full stack Developer 
+# Hi 👋, I'm Moazzam Ilyas Butt
+### Full-Stack & AI-Augmented Web Developer
 
-<p align="left"> <img src="https://komarev.com/ghpvc/?username=moazzamlaptop0-beep&label=Profile views&color=0e75b6&style=flat" alt="moazzamlaptop0-beep" /> </p>
+Building clean, responsive web applications, scalable backend systems, and practical AI-powered workflows.
 
-<p align="left"> <a href="https://github.com/ryo-ma/github-profile-trophy"><img src="https://github-profile-trophy.vercel.app/?username=moazzamlaptop0-beep" alt="moazzamlaptop0-beep" /></a> </p>
+[![Portfolio](https://img.shields.io/badge/Portfolio-DEV_VERSE-10B981?style=for-the-badge&logo=vercel&logoColor=white)](https://github.com/moazzamlaptop0-beep)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Moazzam_Ilyas_Butt-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/moazzam-ilyas-butt-27134840a)
+[![Email](https://img.shields.io/badge/Email-moazzam.developer%40gmail.com-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:moazzam.developer@gmail.com)
+![Profile Views](https://komarev.com/ghpvc/?username=moazzamlaptop0-beep&label=Profile+Views&color=10b981&style=for-the-badge)
 
-- 🔭 I'm currently working on **A full-stack Application Developer featuring real-time data sync.**
+</div>
 
-- 🌱 I'm currently learning **Advanced TypeScript design patterns, Next.js App Router, and GraphQL.
-Docker containerization, CI/CD pipelines, and cloud deployments on AWS.**
+---
 
-- 👯 I'm looking to collaborate on **Open-source JavaScript/TypeScript developer tools and libraries.
+### 🚀 About Me
 
-SaaS web applications solving real-world productivity challenges.
+- 💼 **Role:** Frontend & Full-Stack Developer (Systems Limited Intern)
+- 🔭 **Currently Building:** Full-stack web applications with real-time data sync, interactive dashboards, and AI integrations
+- 🌱 **Currently Learning:** Advanced TypeScript patterns, Next.js App Router, GraphQL, Docker containerization, CI/CD pipelines, and AWS cloud deployments
+- 🤝 **Open to Collaborate On:** Open-source JS/TS developer tools, SaaS web apps, and AI-driven full-stack builds
+- 💬 **Ask Me About:** React architecture, FastAPI / Node.js backends, clean code structuring, and applied ML/CV workflows
 
-Community-driven full-stack projects and hackathon builds.**
+---
 
-- 💬 Ask me about **Clean code principles, folder structuring, and developer workflows.
-Full-stack development with React, Node.js, Express, and RESTful APIs. **
+### 🛠️ Tech Stack & Tools
 
-- 📫 How to reach me **moazzam.developer@gmail.com**
-
-<h3 align="left">Connect with me:</h3>
+#### **Frontend & UI Engineering**
 <p align="left">
-<a href="https://github.com/moazzamlaptop0-beep" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/github.svg" alt="moazzamlaptop0-beep" height="30" width="40" /></a>
+  <img src="https://skillicons.dev/icons?i=html,css,js,ts,react,tailwind,vite,mui&theme=dark" alt="Frontend Stack" />
 </p>
 
-<h3 align="left">Languages and Tools:</h3>
-<p align="left"> <a href="https://developer.mozilla.org/en-US/docs/Web/anaconda" target="_blank" rel="noreferrer"> <img src="https://skillicons.dev/icons?i=anaconda" alt="anaconda" width="40" height="40"/> </a> <a href="https://developer.mozilla.org/en-US/docs/Web/cplusplus" target="_blank" rel="noreferrer"> <img src="https://skillicons.dev/icons?i=cpp" alt="cplusplus" width="40" height="40"/> </a> <a href="https://developer.mozilla.org/en-US/docs/Web/css3" target="_blank" rel="noreferrer"> <img src="https://skillicons.dev/icons?i=css" alt="css3" width="40" height="40"/> </a> <a href="https://developer.mozilla.org/en-US/docs/Web/express" target="_blank" rel="noreferrer"> <img src="https://skillicons.dev/icons?i=express" alt="express" width="40" height="40"/> </a> <a href="https://developer.mozilla.org/en-US/docs/Web/fastapi" target="_blank" rel="noreferrer"> <img src="https://skillicons.dev/icons?i=fastapi" alt="fastapi" width="40" height="40"/> </a> <a href="https://developer.mozilla.org/en-US/docs/Web/git" target="_blank" rel="noreferrer"> <img src="https://skillicons.dev/icons?i=git" alt="git" width="40" height="40"/> </a> <a href="https://developer.mozilla.org/en-US/docs/Web/gradio" target="_blank" rel="noreferrer"> <img src="https://cdn.simpleicons.org/gradio/FF7C00" alt="gradio" width="40" height="40"/> </a> <a href="https://developer.mozilla.org/en-US/docs/Web/html5" target="_blank" rel="noreferrer"> <img src="https://skillicons.dev/icons?i=html" alt="html5" width="40" height="40"/> </a> <a href="https://developer.mozilla.org/en-US/docs/Web/huggingface" target="_blank" rel="noreferrer"> <img src="https://cdn.simpleicons.org/huggingface" alt="huggingface" width="40" height="40"/> </a> <a href="https://developer.mozilla.org/en-US/docs/Web/javascript" target="_blank" rel="noreferrer"> <img src="https://skillicons.dev/icons?i=js" alt="javascript" width="40" height="40"/> </a> <a href="https://developer.mozilla.org/en-US/docs/Web/jupyter" target="_blank" rel="noreferrer"> <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/jupyter/jupyter-original-wordmark.svg" alt="jupyter" width="40" height="40"/> </a> <a href="https://developer.mozilla.org/en-US/docs/Web/keras" target="_blank" rel="noreferrer"> <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/keras/keras-original.svg" alt="keras" width="40" height="40"/> </a> <a href="https://developer.mozilla.org/en-US/docs/Web/matplotlib" target="_blank" rel="noreferrer"> <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/matplotlib/matplotlib-original.svg" alt="matplotlib" width="40" height="40"/> </a> <a href="https://developer.mozilla.org/en-US/docs/Web/mysql" target="_blank" rel="noreferrer"> <img src="https://skillicons.dev/icons?i=mysql" alt="mysql" width="40" height="40"/> </a> <a href="https://developer.mozilla.org/en-US/docs/Web/nodejs" target="_blank" rel="noreferrer"> <img src="https://skillicons.dev/icons?i=nodejs" alt="nodejs" width="40" height="40"/> </a> <a href="https://developer.mozilla.org/en-US/docs/Web/numpy" target="_blank" rel="noreferrer"> <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/numpy/numpy-original.svg" alt="numpy" width="40" height="40"/> </a> <a href="https://developer.mozilla.org/en-US/docs/Web/ollama" target="_blank" rel="noreferrer"> <img src="https://cdn.simpleicons.org/ollama" alt="ollama" width="40" height="40"/> </a> <a href="https://developer.mozilla.org/en-US/docs/Web/pandas" target="_blank" rel="noreferrer"> <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/pandas/pandas-original.svg" alt="pandas" width="40" height="40"/> </a> <a href="https://developer.mozilla.org/en-US/docs/Web/postgresql" target="_blank" rel="noreferrer"> <img src="https://skillicons.dev/icons?i=postgres" alt="postgresql" width="40" height="40"/> </a> <a href="https://developer.mozilla.org/en-US/docs/Web/postman" target="_blank" rel="noreferrer"> <img src="https://skillicons.dev/icons?i=postman" alt="postman" width="40" height="40"/> </a> <a href="https://developer.mozilla.org/en-US/docs/Web/python" target="_blank" rel="noreferrer"> <img src="https://skillicons.dev/icons?i=py" alt="python" width="40" height="40"/> </a> <a href="https://developer.mozilla.org/en-US/docs/Web/pytorch" target="_blank" rel="noreferrer"> <img src="https://skillicons.dev/icons?i=pytorch" alt="pytorch" width="40" height="40"/> </a> <a href="https://developer.mozilla.org/en-US/docs/Web/react" target="_blank" rel="noreferrer"> <img src="https://skillicons.dev/icons?i=react" alt="react" width="40" height="40"/> </a> <a href="https://developer.mozilla.org/en-US/docs/Web/scikit_learn" target="_blank" rel="noreferrer"> <img src="https://skillicons.dev/icons?i=scikitlearn" alt="scikit_learn" width="40" height="40"/> </a> <a href="https://developer.mozilla.org/en-US/docs/Web/seaborn" target="_blank" rel="noreferrer"> <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/python/python-original.svg" alt="seaborn" width="40" height="40"/> </a> <a href="https://developer.mozilla.org/en-US/docs/Web/streamlit" target="_blank" rel="noreferrer"> <img src="https://cdn.simpleicons.org/streamlit/FF4B4B" alt="streamlit" width="40" height="40"/> </a> <a href="https://developer.mozilla.org/en-US/docs/Web/tailwind" target="_blank" rel="noreferrer"> <img src="https://skillicons.dev/icons?i=tailwind" alt="tailwind" width="40" height="40"/> </a> <a href="https://developer.mozilla.org/en-US/docs/Web/tensorflow" target="_blank" rel="noreferrer"> <img src="https://skillicons.dev/icons?i=tensorflow" alt="tensorflow" width="40" height="40"/> </a> <a href="https://developer.mozilla.org/en-US/docs/Web/typescript" target="_blank" rel="noreferrer"> <img src="https://skillicons.dev/icons?i=ts" alt="typescript" width="40" height="40"/> </a></p>
+#### **Backend, Databases & DevOps**
+<p align="left">
+  <img src="https://skillicons.dev/icons?i=py,fastapi,nodejs,express,dotnet,postgres,mysql,git,postman&theme=dark" alt="Backend & DB Stack" />
+</p>
 
-<p><img align="left" src="https://github-readme-stats.vercel.app/api/top-langs?username=moazzamlaptop0-beep&show_icons=true&locale=en&layout=compact" alt="moazzamlaptop0-beep" /></p>
+#### **AI, Machine Learning & Data Science**
+<p align="left">
+  <img src="https://skillicons.dev/icons?i=tensorflow,pytorch,scikitlearn,opencv,anaconda,cpp&theme=dark" alt="AI & ML Stack" />
+</p>
 
-<p>&nbsp;<img align="center" src="https://github-readme-stats.vercel.app/api?username=moazzamlaptop0-beep&show_icons=true&locale=en" alt="moazzamlaptop0-beep" /></p>
+---
 
-<p><img align="center" src="https://github-readme-streak-stats.herokuapp.com/?user=moazzamlaptop0-beep&" alt="moazzamlaptop0-beep" /></p>
+### 📌 Featured Builds
 
+| Project | Overview | Tech Stack |
+| :--- | :--- | :--- |
+| **Skin Disease AI Hub** | Deep learning skin disease screening & doctor recommendation platform | React · FastAPI · TensorFlow · PostgreSQL |
+| **IVR & Flow Monitor** | Automated IVR backend demo with real-time node monitoring dashboard | React Flow · Node.js · REST APIs |
+| **Nike Storefront UI** | High-contrast e-commerce storefront with masked video typography & motion | React · Tailwind CSS · Framer Motion |
+| **Psychology AI Assistant** | Conversational AI assistant built for mental wellness guidance | Python · Streamlit · Gemini API |
+
+---
+
+### 🎓 Certifications
+
+- **Authentication and Authorization for Web/API (LFEL1004)** — *Linux Foundation* (August 2026)
+- **AI for Business Professionals** — *HP LIFE / HP Foundation* (August 2026)
+
+---
+
+### 📈 GitHub Activity & Analytics
+
+<div align="center">
+
+<p>
+  <img src="https://github-readme-stats.vercel.app/api?username=moazzamlaptop0-beep&show_icons=true&include_all_commits=true&count_private=true&theme=tokyonight&hide_border=true&bg_color=09090b&title_color=10b981&icon_color=10b981&text_color=d4d4d8" alt="GitHub Stats" height="165" />
+  <img src="https://github-readme-stats.vercel.app/api/top-langs?username=moazzamlaptop0-beep&layout=compact&langs_count=8&theme=tokyonight&hide_border=true&bg_color=09090b&title_color=10b981&icon_color=10b981&text_color=d4d4d8" alt="Top Languages" height="165" />
+</p>
+
+<p>
+  <img src="https://github-readme-streak-stats.herokuapp.com/?user=moazzamlaptop0-beep&theme=tokyonight&hide_border=true&background=09090b&ring=10b981&fire=10b981&currStreakLabel=10b981" alt="GitHub Streak" />
+</p>
+
+<p>
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/moazzamlaptop0-beep/moazzamlaptop0-beep/output/github-snake-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/moazzamlaptop0-beep/moazzamlaptop0-beep/output/github-snake.svg" />
+    <img alt="Contribution Graph Snake Animation" src="https://raw.githubusercontent.com/moazzamlaptop0-beep/moazzamlaptop0-beep/output/github-snake.svg" width="100%" />
+  </picture>
+</p>
+
+<p>
+  <a href="https://github.com/ryo-ma/github-profile-trophy">
+    <img src="https://github-profile-trophy.vercel.app/?username=moazzamlaptop0-beep&theme=onedark&no-frame=true&no-bg=true&row=1&column=6" alt="GitHub Trophies" />
+  </a>
+</p>
+
+</div>
