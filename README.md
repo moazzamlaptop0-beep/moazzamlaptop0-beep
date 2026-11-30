@@ -23,7 +23,7 @@
   <a href="https://github.com/moazzamlaptop0-beep?tab=repositories"><img src="./assets/p-ivr.svg" width="48.5%" alt="IVR and Flow Monitor. Automated IVR backend demo with a real-time node monitoring dashboard. React Flow, Node.js, REST APIs." /></a>
 </p>
 <p align="center">
-  <a href="https://github.com/moazzamlaptop0-beep?tab=repositories"><img src="./assets/p-nike.svg" width="48.5%" alt="Nike Storefront UI. High-contrast storefront with masked video typography and fluid motion. React, Tailwind CSS, Framer Motion." /></a>
+  <a href="[https://github.com/moazzamlaptop0-beep?tab=repositories](https://nike-website-ntnb77wqe-moazzamlaptop0-beeps-projects.vercel.app/)"><img src="./assets/p-nike.svg" width="48.5%" alt="Nike Storefront UI. High-contrast storefront with masked video typography and fluid motion. React, Tailwind CSS, Framer Motion." /></a>
   <a href="https://github.com/moazzamlaptop0-beep?tab=repositories"><img src="./assets/p-psych.svg" width="48.5%" alt="Psychology AI Assistant. Conversational AI assistant built for mental wellness guidance. Python, Streamlit, Gemini API." /></a>
 </p>
 
