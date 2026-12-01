@@ -1,4 +1,4 @@
-name: Generate snake
+name: Generate snake and stats
 
 on:
   schedule:
@@ -24,6 +24,118 @@ jobs:
           outputs: |
             dist/github-snake.svg?color_snake=#10b981
             dist/github-snake-dark.svg?palette=github-dark&color_snake=#10b981
+
+      - name: Generate stats cards
+        continue-on-error: true
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          LOGIN: ${{ github.repository_owner }}
+        run: |
+          python3 - <<'PY'
+          import os, json, html, datetime as dt, urllib.request
+
+          TOKEN, LOGIN = os.environ["GITHUB_TOKEN"], os.environ["LOGIN"]
+          EXCLUDE = {"Jupyter Notebook"}  # languages to leave out of the chart
+
+
+          def gql(query, **variables):
+              req = urllib.request.Request(
+                  "https://api.github.com/graphql",
+                  json.dumps({"query": query, "variables": variables}).encode(),
+                  {"Authorization": "bearer " + TOKEN, "Content-Type": "application/json", "User-Agent": "profile-stats"},
+              )
+              out = json.load(urllib.request.urlopen(req, timeout=30))
+              if out.get("errors"):
+                  print("GraphQL warnings:", out["errors"])
+              return out["data"]["user"]
+
+
+          u = gql("""query($l:String!){user(login:$l){
+            createdAt
+            pullRequests{totalCount}
+            issues{totalCount}
+            repositoriesContributedTo(first:1,contributionTypes:[COMMIT,ISSUE,PULL_REQUEST,REPOSITORY]){totalCount}
+            contributionsCollection{contributionCalendar{totalContributions weeks{contributionDays{contributionCount}}}}
+            repositories(first:100,ownerAffiliations:OWNER,isFork:false,privacy:PUBLIC){nodes{stargazerCount
+              languages(first:10,orderBy:{field:SIZE,direction:DESC}){edges{size node{name color}}}}}}}""", l=LOGIN)
+
+          # commits, all time (one query per calendar year)
+          now = dt.datetime.now(dt.timezone.utc)
+          commits = 0
+          for y in range(int(u["createdAt"][:4]), now.year + 1):
+              end = now if y == now.year else dt.datetime(y, 12, 31, 23, 59, 59, tzinfo=dt.timezone.utc)
+              c = gql("""query($l:String!,$f:DateTime!,$t:DateTime!){user(login:$l){
+            contributionsCollection(from:$f,to:$t){totalCommitContributions}}}""",
+                      l=LOGIN, f=f"{y}-01-01T00:00:00Z", t=end.strftime("%Y-%m-%dT%H:%M:%SZ"))
+              commits += c["contributionsCollection"]["totalCommitContributions"]
+
+          cal = u["contributionsCollection"]["contributionCalendar"]
+          weeks = [sum(d["contributionCount"] for d in w["contributionDays"]) for w in cal["weeks"]][-52:]
+          repos = u["repositories"]["nodes"]
+          stars = sum(r["stargazerCount"] for r in repos)
+          sizes, colors = {}, {}
+          for r in repos:
+              for e in r["languages"]["edges"]:
+                  n = e["node"]["name"]
+                  if n not in EXCLUDE:
+                      sizes[n] = sizes.get(n, 0) + e["size"]
+                      colors[n] = e["node"]["color"] or "#8b949e"
+          tot = sum(sizes.values()) or 1
+          langs = [kv for kv in sorted(sizes.items(), key=lambda kv: -kv[1]) if kv[1] / tot >= 0.005][:6]  # hide <0.5%
+
+
+          def text(x, y, s, size, fill, weight=400, anchor="start"):
+              return (f'<text class="s" x="{x}" y="{y}" font-size="{size}" font-weight="{weight}" fill="{fill}" '
+                      f'text-anchor="{anchor}">{html.escape(str(s))}</text>')
+
+
+          def card(label, body):
+              return ('<svg xmlns="http://www.w3.org/2000/svg" width="390" height="224" viewBox="0 0 390 224" role="img" '
+                      f'aria-label="{html.escape(label)}"><title>{html.escape(label)}</title>'
+                      "<style>.s{font-family:'Segoe UI','SF Pro Display',system-ui,-apple-system,Arial,sans-serif}</style>"
+                      '<rect x=".5" y=".5" width="389" height="223" rx="17.5" fill="#0a0c0f" stroke="#fff" stroke-opacity=".09"/>'
+                      + body + "</svg>")
+
+
+          # --- card 1: numbers + weekly activity bars
+          rows = [("Stars earned", stars), ("Commits, all time", commits), ("Pull requests", u["pullRequests"]["totalCount"]),
+                  ("Issues opened", u["issues"]["totalCount"]), ("Repos contributed to", u["repositoriesContributedTo"]["totalCount"])]
+          b = text(24, 38, "GitHub stats", 18, "#f4f4f5", 700)
+          b += text(366, 38, f'{cal["totalContributions"]:,} contributions, last year', 12, "#71717a", 400, "end")
+          for i, (k, v) in enumerate(rows):
+              b += text(24, 70 + 24 * i, k, 13.5, "#a1a1aa") + text(366, 70 + 24 * i, f"{v:,}", 14, "#e4e4e7", 700, "end")
+          top = max(weeks) or 1
+          for i, w in enumerate(weeks):
+              h = max(2.0, 26 * w / top)
+              b += (f'<rect x="{24 + i * 6.6:.1f}" y="{210 - h:.1f}" width="5" height="{h:.1f}" rx="1.5" '
+                    f'fill="#10b981" fill-opacity="{0.95 if w else 0.2}"/>')
+          stats_svg = card("GitHub stats: " + ", ".join(f"{k} {v}" for k, v in rows), b)
+
+          # --- card 2: top languages
+          b = text(24, 38, "Top languages", 18, "#f4f4f5", 700)
+          b += '<clipPath id="r"><rect x="24" y="54" width="342" height="10" rx="5"/></clipPath><g clip-path="url(#r)">'
+          x = 24.0
+          for n, s in langs:
+              w = 342 * s / tot
+              b += f'<rect x="{x:.1f}" y="54" width="{w:.1f}" height="10" fill="{colors[n]}"/>'
+              x += w
+          b += f'<rect x="{x:.1f}" y="54" width="{max(0, 366 - x):.1f}" height="10" fill="#27272a"/></g>'
+          for i, (n, s) in enumerate(langs):
+              cx, cy = 24 + 180 * (i % 2), 96 + 28 * (i // 2)
+              name = n if len(n) <= 16 else n[:15] + "…"
+              b += (f'<circle cx="{cx + 5}" cy="{cy - 4}" r="5" fill="{colors[n]}"/>' + text(cx + 18, cy, name, 13.5, "#e4e4e7")
+                    + text(cx + 162, cy, f"{100 * s / tot:.1f}%", 13, "#a1a1aa", 400, "end"))
+          note = "By code size in public repos." + (f" {', '.join(sorted(EXCLUDE))} excluded." if EXCLUDE else "")
+          b += text(24, 208, note, 11.5, "#71717a")
+          langs_svg = card("Top languages: " + ", ".join(f"{n} {100 * s / tot:.1f}%" for n, s in langs), b)
+
+          os.makedirs("dist", exist_ok=True)
+          for name, content in (("stats.svg", stats_svg), ("languages.svg", langs_svg)):
+              with open("dist/" + name, "w", encoding="utf-8") as f:
+                  f.write(content)
+          print("stats:", rows)
+          print("languages:", [(n, round(100 * s / tot, 1)) for n, s in langs])
+          PY
 
       - name: Push to the output branch
         uses: crazy-max/ghaction-github-pages@v3.1.0
